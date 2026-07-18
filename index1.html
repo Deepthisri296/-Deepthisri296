@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepthi Sri Thota | Portfolio</title>
+    
+    <!-- Google Fonts: DM Serif Display & DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Favicon using SVG Data URI (Initials DST) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23be123c'/%3E%3Ctext x='50%25' y='57%25' font-family='sans-serif' font-weight='bold' font-size='40' fill='%23fafaf9' dominant-baseline='middle' text-anchor='middle'%3EDST%3C/text%3E%3C/svg%3E">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            light: '#fffbfb',
+                            warm: '#fafaf9',
+                            dark: '#1c1917',
+                            border: '#e7e5e4',
+                            accent: '#be123c', // Elegant Crimson/Rose
+                            accentHover: '#9f1239'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"DM Serif Display"', 'serif'],
+                        sans: ['"DM Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background-color: #fafaf9;
+            color: #1c1917;
+        }
+        
+        .editorial-heading {
+            font-family: 'DM Serif Display', serif;
+        }
+
+        /* Subtle scroll animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Asymmetric grid decorations */
+        .magazine-grid {
+            background-image: radial-gradient(#e7e5e4 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="selection:bg-brand-accent selection:text-white antialiased">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-brand-warm/80 backdrop-blur-md border-b border-brand-border">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="#" class="editorial-heading text-2xl font-semibold tracking-wide hover:text-brand-accent transition-colors duration-300">
+                D.S.T
+            </a>
+            <div class="hidden md:flex items-center space-x-10 text-sm font-medium tracking-wider uppercase text-brand-dark/70">
+                <a href="#about" class="hover:text-brand-accent transition-colors duration-200">About</a>
+                <a href="#skills" class="hover:text-brand-accent transition-colors duration-200">Skills</a>
+                <a href="#projects" class="hover:text-brand-accent transition-colors duration-200">Projects</a>
+                <a href="#education" class="hover:text-brand-accent transition-colors duration-200">Education</a>
+                <a href="#contact" class="hover:text-brand-accent transition-colors duration-200">Contact</a>
+            </div>
+            <!-- Mobile Menu Toggle Button -->
+            <button id="menu-btn" class="md:hidden p-2 text-brand-dark focus:outline-none" aria-label="Toggle menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-warm border-b border-brand-border px-6 py-4 space-y-4">
+            <a href="#about" class="block text-sm font-semibold uppercase tracking-wider text-brand-dark hover:text-brand-accent transition-colors">About</a>
+            <a href="#skills" class="block text-sm font-semibold uppercase tracking-wider text-brand-dark hover:text-brand-accent transition-colors">Skills</a>
+            <a href="#projects" class="block text-sm font-semibold uppercase tracking-wider text-brand-dark hover:text-brand-accent transition-colors">Projects</a>
+            <a href="#education" class="block text-sm font-semibold uppercase tracking-wider text-brand-dark hover:text-brand-accent transition-colors">Education</a>
+            <a href="#contact" class="block text-sm font-semibold uppercase tracking-wider text-brand-dark hover:text-brand-accent transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section / Editorial About -->
+    <header id="about" class="relative magazine-grid min-h-[90vh] flex items-center py-16 px-6 border-b border-brand-border">
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left Side: Large Bold Name & Role -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center space-x-2 text-sm uppercase tracking-widest text-brand-accent font-semibold bg-brand-accent/10 px-3 py-1.5 rounded-full">
+                    <span>Roll No: 23R11A05Z2</span>
+                </div>
+                <h1 class="editorial-heading text-5xl md:text-7xl lg:text-8xl font-bold leading-tight tracking-tight text-brand-dark">
+                    Deepthi Sri <br class="hidden md:inline" />Thota
+                </h1>
+                <p class="text-xl md:text-2xl font-light text-brand-dark/70 max-w-xl">
+                    Computer Science Student &amp; Aspiring AI/Software Engineer
+                </p>
+                <div class="pt-4 flex flex-wrap gap-4">
+                    <a href="#contact" class="inline-flex items-center space-x-2 bg-brand-dark text-brand-warm hover:bg-brand-accent transition-colors duration-300 px-6 py-3.5 text-sm font-semibold uppercase tracking-wider rounded-lg shadow-sm">
+                        <span>Get In Touch</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#projects" class="inline-flex items-center space-x-2 border border-brand-dark/30 hover:border-brand-accent hover:text-brand-accent transition-all duration-300 px-6 py-3.5 text-sm font-semibold uppercase tracking-wider rounded-lg">
+                        <span>View Work</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side: Big Typographical Editorial Pull-Quote -->
+            <div class="lg:col-span-5 border-t lg:border-t-0 lg:border-l border-brand-border pt-8 lg:pt-0 lg:pl-12 space-y-8 flex flex-col justify-center">
+                <span class="text-xs uppercase tracking-widest text-brand-dark/40 font-bold">00 / INTRO</span>
+                
+                <!-- Large Pull-Quote -->
+                <blockquote class="editorial-heading text-2xl md:text-3xl lg:text-4xl text-brand-dark leading-relaxed italic text-left">
+                    "Motivated Computer Science student with strong problem-solving skills and a keen interest in building intelligent applications."
+                </blockquote>
+                
+                <p class="text-base text-brand-dark/70 leading-relaxed font-sans">
+                    Passionate about AI-based solutions and product-driven development. I focus on creating structured, highly optimized backends, clean frontend interfaces, and deploying robust cloud infrastructures. Seeking opportunities to contribute to innovative, fast-paced teams.
+                </p>
+                
+                <!-- Stats / Quick Info -->
+                <div class="grid grid-cols-2 gap-4 border-t border-brand-border pt-6">
+                    <div>
+                        <span class="block text-2xl font-bold text-brand-accent font-serif">7.78</span>
+                        <span class="text-xs uppercase tracking-wider text-brand-dark/50">Current B.Tech CGPA</span>
+                    </div>
+                    <div>
+                        <span class="block text-2xl font-bold text-brand-accent font-serif">2027</span>
+                        <span class="text-xs uppercase tracking-wider text-brand-dark/50">Expected Graduation</span>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </header>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 px-6 border-b border-brand-border bg-brand-light">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-brand-accent font-bold">01 / CAPABILITIES</span>
+                    <h2 class="editorial-heading text-4xl md:text-5xl font-bold mt-2 text-brand-dark">Technical Skillset</h2>
+                </div>
+                <p class="text-sm uppercase tracking-widest text-brand-dark/50 font-semibold">Structured Expertise</p>
+            </div>
+
+            <!-- Skills Grid (Editorial Asymmetric Columns) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Skill Column 1: Core Programming -->
+                <div class="bg-brand-warm border border-brand-border p-8 rounded-2xl flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-accent/5 rounded-xl flex items-center justify-center mb-6 text-brand-accent">
+                            <i data-lucide="code-2" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="editorial-heading text-2xl font-semibold mb-4">Programming Languages</h3>
+                        <p class="text-sm text-brand-dark/60 mb-6">Core foundations for building logic, web systems, and high-performance algorithms.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-brand-dark text-brand-warm rounded-md text-xs font-semibold tracking-wide uppercase">Java</span>
+                        <span class="px-3 py-1.5 bg-brand-dark text-brand-warm rounded-md text-xs font-semibold tracking-wide uppercase">C Programming</span>
+                        <span class="px-3 py-1.5 bg-brand-dark text-brand-warm rounded-md text-xs font-semibold tracking-wide uppercase">SQL</span>
+                        <span class="px-3 py-1.5 bg-brand-dark text-brand-warm rounded-md text-xs font-semibold tracking-wide uppercase">HTML/CSS</span>
+                    </div>
+                </div>
+
+                <!-- Skill Column 2: Computer Science Fundamentals -->
+                <div class="bg-brand-warm border border-brand-border p-8 rounded-2xl flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-accent/5 rounded-xl flex items-center justify-center mb-6 text-brand-accent">
+                            <i data-lucide="book-open" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="editorial-heading text-2xl font-semibold mb-4">Course Work &amp; Architecture</h3>
+                        <p class="text-sm text-brand-dark/60 mb-6">Academic foundation focusing on algorithmic efficiency, clean patterns, and system designs.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-brand-accent text-white rounded-md text-xs font-semibold tracking-wide uppercase">Data Structures &amp; Algorithms</span>
+                        <span class="px-3 py-1.5 bg-brand-accent text-white rounded-md text-xs font-semibold tracking-wide uppercase">Object-Oriented Programming (OOP)</span>
+                        <span class="px-3 py-1.5 bg-brand-accent text-white rounded-md text-xs font-semibold tracking-wide uppercase">DBMS</span>
+                        <span class="px-3 py-1.5 bg-brand-accent text-white rounded-md text-xs font-semibold tracking-wide uppercase">Operating Systems</span>
+                        <span class="px-3 py-1.5 bg-brand-accent text-white rounded-md text-xs font-semibold tracking-wide uppercase">Computer Networks</span>
+                    </div>
+                </div>
+
+                <!-- Skill Column 3: Cloud & Platforms -->
+                <div class="bg-brand-warm border border-brand-border p-8 rounded-2xl flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-accent/5 rounded-xl flex items-center justify-center mb-6 text-brand-accent">
+                            <i data-lucide="cloud" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="editorial-heading text-2xl font-semibold mb-4">Tools &amp; Infrastructure</h3>
+                        <p class="text-sm text-brand-dark/60 mb-6">Modern tools and deployment infrastructures used to host, scale, and build complex backends.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-brand-dark text-brand-warm rounded-md text-xs font-semibold tracking-wide uppercase">AWS (Beginner)</span>
+                        <span class="px-3 py-1.5 bg-brand-dark text-brand-warm rounded-md text-xs font-semibold tracking-wide uppercase">Amazon S3</span>
+                        <span class="px-3 py-1.5 bg-brand-dark text-brand-warm rounded-md text-xs font-semibold tracking-wide uppercase">Amazon EC2</span>
+                        <span class="px-3 py-1.5 bg-brand-dark text-brand-warm rounded-md text-xs font-semibold tracking-wide uppercase">Spring Boot Core</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 px-6 border-b border-brand-border">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-brand-accent font-bold">02 / CASE STUDIES</span>
+                    <h2 class="editorial-heading text-4xl md:text-5xl font-bold mt-2 text-brand-dark">Featured Projects</h2>
+                </div>
+                <p class="text-sm uppercase tracking-widest text-brand-dark/50 font-semibold">Product Development</p>
+            </div>
+
+            <!-- Projects Layout (Asymmetric Staggered Magazine Columns) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Project 1 (Large - Takes 7 columns) -->
+                <div class="lg:col-span-7 bg-brand-light border border-brand-border p-8 rounded-2xl flex flex-col justify-between hover:border-brand-accent transition-colors duration-300">
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold tracking-widest uppercase text-brand-accent">Full-Stack Application</span>
+                            <span class="text-xs font-mono px-2.5 py-1 bg-brand-border rounded-full text-brand-dark/70">Spring Boot / Java / MySQL</span>
+                        </div>
+                        <h3 class="editorial-heading text-3xl font-bold text-brand-dark hover:text-brand-accent transition-colors">
+                            Book Store Management System
+                        </h3>
+                        <p class="text-brand-dark/75 leading-relaxed text-base">
+                            Developed a highly interactive bookstore management application built around RESTful architecture. Implemented layered structural principles integrating Spring Data JPA for safe and optimized transactional storage. Features secure book inventory tracking, seamless shopping cart flow, and a modularized order processing pipeline. Built an dynamic frontend using HTML, responsive Bootstrap, and JavaScript.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-brand-border flex items-center justify-between">
+                        <span class="text-xs uppercase tracking-wider text-brand-dark/50">Completed Project</span>
+                        <div class="flex items-center space-x-4">
+                            <a href="#" class="inline-flex items-center space-x-1.5 text-sm font-semibold hover:text-brand-accent transition-colors">
+                                <span>Demo Code</span>
+                                <i data-lucide="external-link" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 & 3 Side Stack (Takes 5 columns) -->
+                <div class="lg:col-span-5 space-y-8">
+                    
+                    <!-- Project 2 -->
+                    <div class="bg-brand-light border border-brand-border p-8 rounded-2xl flex flex-col justify-between hover:border-brand-accent transition-colors duration-300">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-bold tracking-widest uppercase text-brand-accent">Web Design</span>
+                                <span class="text-xs font-mono px-2.5 py-1 bg-brand-border rounded-full text-brand-dark/70">HTML / CSS / JS</span>
+                            </div>
+                            <h3 class="editorial-heading text-2xl font-bold text-brand-dark">College Management Website</h3>
+                            <p class="text-brand-dark/75 text-sm leading-relaxed">
+                                Engineered a complete navigation portal with structured panels managing student info, course catalogs, and campus resources. Prioritized highly organized grid layouts, clean accessibility, and intuitive flows.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-brand-border flex items-center justify-between">
+                            <span class="text-xs uppercase tracking-wider text-brand-dark/50 font-mono">Academic Project</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="bg-brand-light border border-brand-border p-8 rounded-2xl flex flex-col justify-between hover:border-brand-accent transition-colors duration-300">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-bold tracking-widest uppercase text-brand-accent">Cloud Computing</span>
+                                <span class="text-xs font-mono px-2.5 py-1 bg-brand-border rounded-full text-brand-dark/70">AWS EC2 / S3</span>
+                            </div>
+                            <h3 class="editorial-heading text-2xl font-bold text-brand-dark">Basic Cloud Setup &amp; Storage</h3>
+                            <p class="text-brand-dark/75 text-sm leading-relaxed">
+                                Practiced systems deployments by setting up virtual computer clusters on EC2 instances and object-based secure archives in Amazon S3. Explored networking architectures and virtualization concepts.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-brand-border flex items-center justify-between">
+                            <span class="text-xs uppercase tracking-wider text-brand-dark/50 font-mono">Cloud Infra Project</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Smart Interviews Program -->
+    <section class="py-24 px-6 border-b border-brand-border bg-brand-warm">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center space-y-4 mb-16">
+                <span class="text-xs uppercase tracking-widest text-brand-accent font-bold">03 / SPECIAL TRAINING</span>
+                <h2 class="editorial-heading text-4xl md:text-5xl font-bold text-brand-dark">Intensive Training</h2>
+            </div>
+            
+            <div class="relative pl-8 border-l-2 border-brand-accent/40 space-y-6">
+                <!-- Bullet indicator -->
+                <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-brand-accent"></div>
+                
+                <div class="space-y-3">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                        <h3 class="editorial-heading text-2xl font-bold text-brand-dark">Smart Interviews Training Program</h3>
+                        <span class="text-sm font-semibold tracking-wider text-brand-accent bg-brand-accent/10 px-3 py-1 rounded-full w-max">2025 – 2026</span>
+                    </div>
+                    <p class="text-brand-dark/65 uppercase text-xs tracking-widest font-bold">Advanced DSA &amp; Contests</p>
+                    <p class="text-brand-dark/75 leading-relaxed text-base pt-2">
+                        Successfully completed a highly competitive, structured Data Structures &amp; Algorithms bootcamp. Reinforced problem-solving speeds and deep analytical logic through targeted competitive coding contests, algorithmic optimizations, and runtime efficiency evaluations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-24 px-6 border-b border-brand-border">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-brand-accent font-bold">04 / HISTORY</span>
+                    <h2 class="editorial-heading text-4xl md:text-5xl font-bold mt-2 text-brand-dark">Education</h2>
+                </div>
+                <p class="text-sm uppercase tracking-widest text-brand-dark/50 font-semibold">Academic Profile</p>
+            </div>
+
+            <!-- Asymmetric Grid or Clean Table for Editorial feel -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- GCET -->
+                <div class="bg-brand-light border-l-4 border-brand-accent p-8 rounded-r-2xl border-y border-r border-brand-border space-y-4">
+                    <span class="text-xs uppercase font-semibold text-brand-dark/50 font-mono">B.Tech - Expected 2027</span>
+                    <h3 class="editorial-heading text-2xl font-bold text-brand-dark leading-snug">Computer Science Engineering</h3>
+                    <p class="text-brand-dark/75 text-sm">Geethanjali College of Engineering and Technology</p>
+                    <div class="pt-4 border-t border-brand-border flex items-center justify-between">
+                        <span class="text-xs uppercase tracking-wider text-brand-dark/50">CGPA</span>
+                        <span class="text-lg font-bold text-brand-accent">7.78 / 10</span>
+                    </div>
+                </div>
+
+                <!-- Junior College -->
+                <div class="bg-brand-light border-l-4 border-brand-accent/50 p-8 rounded-r-2xl border-y border-r border-brand-border space-y-4">
+                    <span class="text-xs uppercase font-semibold text-brand-dark/50 font-mono">Intermediate - 2021-2023</span>
+                    <h3 class="editorial-heading text-2xl font-bold text-brand-dark leading-snug">MPC Board</h3>
+                    <p class="text-brand-dark/75 text-sm">Narayana Junior College, Kuntloor</p>
+                    <div class="pt-4 border-t border-brand-border flex items-center justify-between">
+                        <span class="text-xs uppercase tracking-wider text-brand-dark/50">Percentage</span>
+                        <span class="text-lg font-bold text-brand-dark">94.0 %</span>
+                    </div>
+                </div>
+
+                <!-- High School -->
+                <div class="bg-brand-light border-l-4 border-brand-accent/30 p-8 rounded-r-2xl border-y border-r border-brand-border space-y-4">
+                    <span class="text-xs uppercase font-semibold text-brand-dark/50 font-mono">Secondary School - 2021</span>
+                    <h3 class="editorial-heading text-2xl font-bold text-brand-dark leading-snug">SSC Board</h3>
+                    <p class="text-brand-dark/75 text-sm">Vijyaratna High School, Uppal</p>
+                    <div class="pt-4 border-t border-brand-border flex items-center justify-between">
+                        <span class="text-xs uppercase tracking-wider text-brand-dark/50">GPA</span>
+                        <span class="text-lg font-bold text-brand-dark">10 / 10</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="py-24 px-6 border-b border-brand-border bg-brand-light">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-brand-accent font-bold">05 / ACHIEVEMENTS</span>
+                    <h2 class="editorial-heading text-4xl md:text-5xl font-bold mt-2 text-brand-dark">Certifications</h2>
+                </div>
+                <p class="text-sm uppercase tracking-widest text-brand-dark/50 font-semibold">Verified Credentials</p>
+            </div>
+
+            <!-- List of Certifications with Minimalist Editorial Hover Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Cert 1 -->
+                <div class="group flex items-center justify-between p-6 bg-brand-warm border border-brand-border rounded-xl hover:border-brand-accent transition-colors duration-200">
+                    <div class="flex items-center space-x-4">
+                        <div class="p-3 bg-brand-accent/5 rounded-lg text-brand-accent group-hover:bg-brand-accent group-hover:text-white transition-all duration-300">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-brand-dark group-hover:text-brand-accent transition-colors">Python Programming</h4>
+                            <p class="text-xs text-brand-dark/50">VAC (Value Added Course)</p>
+                        </div>
+                    </div>
+                    <i data-lucide="check-circle" class="w-5 h-5 text-brand-accent/55"></i>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="group flex items-center justify-between p-6 bg-brand-warm border border-brand-border rounded-xl hover:border-brand-accent transition-colors duration-200">
+                    <div class="flex items-center space-x-4">
+                        <div class="p-3 bg-brand-accent/5 rounded-lg text-brand-accent group-hover:bg-brand-accent group-hover:text-white transition-all duration-300">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-brand-dark group-hover:text-brand-accent transition-colors">Java Programming</h4>
+                            <p class="text-xs text-brand-dark/50">Oracle Academy</p>
+                        </div>
+                    </div>
+                    <i data-lucide="check-circle" class="w-5 h-5 text-brand-accent/55"></i>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="group flex items-center justify-between p-6 bg-brand-warm border border-brand-border rounded-xl hover:border-brand-accent transition-colors duration-200">
+                    <div class="flex items-center space-x-4">
+                        <div class="p-3 bg-brand-accent/5 rounded-lg text-brand-accent group-hover:bg-brand-accent group-hover:text-white transition-all duration-300">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-brand-dark group-hover:text-brand-accent transition-colors">Full Stack Java Development</h4>
+                            <p class="text-xs text-brand-dark/50">SkillDZire</p>
+                        </div>
+                    </div>
+                    <i data-lucide="check-circle" class="w-5 h-5 text-brand-accent/55"></i>
+                </div>
+
+                <!-- Cert 4 -->
+                <div class="group flex items-center justify-between p-6 bg-brand-warm border border-brand-border rounded-xl hover:border-brand-accent transition-colors duration-200">
+                    <div class="flex items-center space-x-4">
+                        <div class="p-3 bg-brand-accent/5 rounded-lg text-brand-accent group-hover:bg-brand-accent group-hover:text-white transition-all duration-300">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-brand-dark group-hover:text-brand-accent transition-colors">Networking Essentials</h4>
+                            <p class="text-xs text-brand-dark/50">Cisco</p>
+                        </div>
+                    </div>
+                    <i data-lucide="check-circle" class="w-5 h-5 text-brand-accent/55"></i>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer Section -->
+    <footer id="contact" class="py-24 px-6 bg-brand-dark text-brand-warm border-t border-stone-800">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Info Summary -->
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-xs uppercase tracking-widest text-brand-accent font-bold">06 / CONNECT</span>
+                    <h2 class="editorial-heading text-4xl md:text-5xl font-bold leading-tight">
+                        Let's build something <br class="hidden sm:inline" />meaningful together.
+                    </h2>
+                    <p class="text-brand-warm/60 max-w-md">
+                        Currently seeking internships, part-time developer roles, and projects. Feel free to contact me for chats on software engineering or AI!
+                    </p>
+                    
+                    <!-- Call Out Email Link Directly -->
+                    <div class="pt-4">
+                        <a href="mailto:23r11a05z2@gcet.edu.in" class="inline-flex items-center space-x-3 text-2xl font-serif text-brand-accent hover:underline decoration-brand-accent/50 underline-offset-8">
+                            <span>23r11a05z2@gcet.edu.in</span>
+                            <i data-lucide="arrow-up-right" class="w-6 h-6"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Communication Grid -->
+                <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-8 border-t lg:border-t-0 lg:border-l border-stone-800 pt-8 lg:pt-0 lg:pl-12">
+                    
+                    <!-- Direct Contacts -->
+                    <div class="space-y-4">
+                        <h4 class="text-xs uppercase tracking-widest text-stone-500 font-bold">Direct Channels</h4>
+                        <div class="space-y-3">
+                            <a href="tel:+919704874270" class="flex items-center space-x-2 text-sm text-brand-warm/80 hover:text-brand-accent transition-colors">
+                                <i data-lucide="phone" class="w-4 h-4 text-stone-500"></i>
+                                <span>+91 97048 74270</span>
+                            </a>
+                            <div class="flex items-center space-x-2 text-sm text-brand-warm/80">
+                                <i data-lucide="map-pin" class="w-4 h-4 text-stone-500"></i>
+                                <span>Hyderabad, Telangana, IN</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Developer Networks -->
+                    <div class="space-y-4">
+                        <h4 class="text-xs uppercase tracking-widest text-stone-500 font-bold">Online Profiles</h4>
+                        <div class="flex flex-wrap gap-3">
+                            <!-- GitHub Profile Link -->
+                            <a href="https://github.com" target="_blank" class="p-3 bg-stone-900 border border-stone-800 rounded-lg hover:border-brand-accent transition-colors text-brand-warm/80 hover:text-brand-accent" aria-label="Github Profile">
+                                <i data-lucide="github" class="w-5 h-5"></i>
+                            </a>
+                            <!-- LinkedIn Profile Link -->
+                            <a href="https://linkedin.com" target="_blank" class="p-3 bg-stone-900 border border-stone-800 rounded-lg hover:border-brand-accent transition-colors text-brand-warm/80 hover:text-brand-accent" aria-label="LinkedIn Profile">
+                                <i data-lucide="linkedin" class="w-5 h-5"></i>
+                            </a>
+                            <!-- LeetCode/Coding Profile placeholder link -->
+                            <a href="https://leetcode.com" target="_blank" class="p-3 bg-stone-900 border border-stone-800 rounded-lg hover:border-brand-accent transition-colors text-brand-warm/80 hover:text-brand-accent" aria-label="Leetcode Profile">
+                                <i data-lucide="code" class="w-5 h-5"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Footer Meta -->
+            <div class="mt-16 pt-8 border-t border-stone-800 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-stone-500">
+                <p>&copy; 2026 Deepthi Sri Thota. All rights reserved.</p>
+                <p class="font-mono">Created with portfolio.builder.gem</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts for menu interactions and reveal dynamics -->
+    <script>
+        // Init Lucide Icons
+        lucide.createIcons();
+
+        // Responsive Mobile Menu Drawer Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when links are clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Intersection Observer to run smooth editorial slide revelations
+        const reveals = document.querySelectorAll('.reveal');
+        
+        const revealOnScroll = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target); // Reveal once
+                }
+            });
+        }, {
+            threshold: 0.15
+        });
+
+        // Add reveal classes to specific editorial elements dynamically
+        document.querySelectorAll('section, header').forEach(sec => {
+            sec.classList.add('reveal');
+            revealOnScroll.observe(sec);
+        });
+    </script>
+</body>
+</html>
